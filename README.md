@@ -18,6 +18,9 @@ También incluye **funciones, procedimientos, triggers y vistas** para automatiz
 
 ---
 
+<img width="870" height="1029" alt="Captura desde 2026-08-27 11-08-30" src="https://github.com/user-attachments/assets/803d887d-8e0c-4ec3-b0c5-5af036ffe469" />
+
+
 ## 🗄️ Tablas y relaciones
 
 ### `cliente`
